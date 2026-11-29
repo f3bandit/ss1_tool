@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-11-27 22:08 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **260912**, MiSTer Main `8f2fc4c`.
+Checked 2026-11-29 10:41 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **260912**, MiSTer Main `e23f782`.
 
 | | Verdict |
 |---|---|
@@ -59,7 +59,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 31.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 298. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 104.
+Commits checked since 2025-10-01: 300. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 106.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
