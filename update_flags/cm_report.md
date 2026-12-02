@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-01 21:36 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **260912**, MiSTer Main `670e748`.
+Checked 2026-12-02 17:38 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **260912**, MiSTer Main `b68fc36`.
 
 | | Verdict |
 |---|---|
@@ -38,14 +38,14 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• vhd: accept "name=value" lines in the geometry .cfg (Dec 1); terminate the .cfg file name and bound it to the buffer (Dec 1)
 • XL1200: Ethernet bridge (the 82586 in the FPGA, Main as the wire) and the cloc (Nov 27)
 • Firebeat: serve CD/DVD and hard disk CHDs (Nov 23)
 • DECAlphaStation200: support/decalpha, the DEC AlphaStation 200 core's Main side (Nov 14)
 • VideoBrain: create/mount new tape/printer images (Nov 9)
 • PC-8801: mount one disk of a multi-disk D88 (Oct 27); let a floppy image grow when the core moves a track (Oct 15)
-• SGI Indy: Ethernet and SCSI write buffer (Oct 24)
-• and 7 more systems (full report: update_flags/cm_report.md)
-MiSTer fixes it doesn't have yet (video, input, menu): 32.
+• and 8 more systems (full report: update_flags/cm_report.md)
+MiSTer fixes it doesn't have yet (video, input, menu): 33.
 ```
 
 ## Linux details
@@ -59,7 +59,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 32.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 302. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 107.
+Commits checked since 2025-10-01: 307. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 109.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -160,7 +160,12 @@ Commits checked since 2025-10-01: 302. Its base: about **2026-05-26**. Commits a
 ### XL1200
 - `8f2fc4c` 2026-11-27 XL1200: Ethernet bridge (the 82586 in the FPGA, Main as the wire) and the clock as UTC (#1438)
 
+### vhd
+- `ec4ae79` 2026-12-01 vhd: accept "name=value" lines in the geometry .cfg
+- `50ebd7c` 2026-12-01 vhd: terminate the .cfg file name and bound it to the buffer
+
 ### MiSTer itself (video, input, menu, files)
+- `cdae0f9` 2026-12-02 mgl: start every item with submenu = -1 (#1443)
 - `d1d3857` 2026-11-30 menu: remember last loaded core.
 - `f739cc4` 2026-11-26 Add opt-in USB mt32-pi control and per-core synth selection (#1437)
 - `a5c1b78` 2026-11-25 input: set the PlayStation lightbar for Kernel 6.18 (#1436)
