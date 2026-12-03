@@ -1,28 +1,21 @@
 # Console Mode safety report
 
-Checked 2026-12-02 17:38 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **260912**, MiSTer Main `b68fc36`.
+Checked 2026-12-03 19:43 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `5aed6c8`.
 
 | | Verdict |
 |---|---|
-| MiSTer Linux update | **unsafe** |
+| MiSTer Linux update | **warning** |
 | Cores (MiSTer Main) | **warning** |
 
 ## Linux alert (what SS1 Tool shows)
 
 ```
-< unsafe > MiSTer Linux 2026-09-12 (kernel 6.18.38), checked against Console Mode 2.0-RC-1. Installing it (update_linux) replaces Console Mode's own Linux (kernel 5.15.1).
+< warning > MiSTer Linux 2026-12-03 (kernel 6.18.38), checked against Console Mode 2.0-RC-1. Installing it (update_linux) replaces Console Mode's own Linux (kernel 5.15.1).
 What breaks or changes for Console Mode:
 • 1 USB WiFi/Bluetooth adapter(s) Console Mode's drivers support have no driver in it: rtl8192cu: 07B8:8188
 • New kernel series: Console Mode's Linux is 5.15.1, this one 6.18.38 (drivers and timing change)
 Checked and fine: every library Console Mode's programs load is there, new enough; so are the tools and files they use.
-Found on the SuperStation One:
-• SD card: games can stutter or load very slowly on slower SD cards (the card read time limit is too short on 6.18)
-• exFAT: big game folders open slower than before
-• USB: while the NVMe drive is busy, controllers behind a hub can register phantom button presses
-• Xbox-style controllers may not be detected after switching on
-• DualShock 4: Options acts as the Guide button
-• Some Bluetooth and WiFi adapters still lack drivers or firmware
-Keep update_linux = false for now.
+It should work; keep update_linux = false if you'd rather wait for Console Mode's own Linux update.
 ```
 
 ## Cores alert
@@ -45,7 +38,7 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • VideoBrain: create/mount new tape/printer images (Nov 9)
 • PC-8801: mount one disk of a multi-disk D88 (Oct 27); let a floppy image grow when the core moves a track (Oct 15)
 • and 8 more systems (full report: update_flags/cm_report.md)
-MiSTer fixes it doesn't have yet (video, input, menu): 33.
+MiSTer fixes it doesn't have yet (video, input, menu): 34.
 ```
 
 ## Linux details
@@ -59,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 33.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 307. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 109.
+Commits checked since 2025-10-01: 309. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 110.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -165,6 +158,7 @@ Commits checked since 2025-10-01: 307. Its base: about **2026-05-26**. Commits a
 - `50ebd7c` 2026-12-01 vhd: terminate the .cfg file name and bound it to the buffer
 
 ### MiSTer itself (video, input, menu, files)
+- `3063d47` 2026-12-03 Add ini option to remember last used core.
 - `cdae0f9` 2026-12-02 mgl: start every item with submenu = -1 (#1443)
 - `d1d3857` 2026-11-30 menu: remember last loaded core.
 - `f739cc4` 2026-11-26 Add opt-in USB mt32-pi control and per-core synth selection (#1437)
