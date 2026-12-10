@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-06 19:23 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `5771e3e`.
+Checked 2026-12-10 19:55 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `75bce76`.
 
 | | Verdict |
 |---|---|
@@ -31,13 +31,13 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue,  (Dec 10)
 • MSX: mount the battery-backed SRAM images the core asks for (Dec 6)
 • vhd: accept "name=value" lines in the geometry .cfg (Dec 1); terminate the .cfg file name and bound it to the buffer (Dec 1)
 • XL1200: Ethernet bridge (the 82586 in the FPGA, Main as the wire) and the cloc (Nov 27)
 • Firebeat: serve CD/DVD and hard disk CHDs (Nov 23)
 • DECAlphaStation200: support/decalpha, the DEC AlphaStation 200 core's Main side (Nov 14)
-• VideoBrain: create/mount new tape/printer images (Nov 9)
-• and 9 more systems (full report: update_flags/cm_report.md)
+• and 10 more systems (full report: update_flags/cm_report.md)
 MiSTer fixes it doesn't have yet (video, input, menu): 34.
 ```
 
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 34.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 313. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 113.
+Commits checked since 2025-10-01: 315. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 114.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -125,6 +125,9 @@ Commits checked since 2025-10-01: 313. Its base: about **2026-05-26**. Commits a
 - `5a3a086` 2026-09-29 NeXT: is_next() also matches the NeXT-Color core (#1329)
 - `7f34486` 2026-09-24 NeXT: serve the SCSI target responses, CD audio and the MO ECC from Main
 - `6cda9cc` 2026-09-10 Add support for NeXT - Ethernet and RTC
+
+### NeXT-Color
+- `0e8e9d2` 2026-12-10 NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue, shared offload helpers (#1454)
 
 ### Nintendo 64
 - `5b3ae64` 2026-09-18 N64: Improved CIC detection (#1318)

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T19:23:54+00:00",
+ "checked": "2026-12-10T19:55:34+00:00",
  "cm_manifest": "d369a51bc6422137c71e78dadc038cd7",
  "cm_version": "2.0-RC-1",
  "known": "932faa982d76b8839bee0eb3fea5a18e",
@@ -26,7 +26,7 @@
  "linux_hash": "1f7bf2a4ae7bfed1b51085efa8bf784e",
  "linux_url": "https://github.com/MiSTer-devel/Distribution_MiSTer/releases/download/all_releases/linux_release_20261203.7z",
  "linux_version": "261203",
- "main_head": "5771e3e67cca29082bdb8b5e4b33c5109168e25f",
+ "main_head": "75bce7615a43443b85e8ee3d79a52d904c2c4b33",
  "verdicts": {
   "cores": "warning",
   "linux": "warning"
