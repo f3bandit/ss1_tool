@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-14 15:51 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `461d253`.
+Checked 2026-12-15 12:50 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `83da297`.
 
 | | Verdict |
 |---|---|
@@ -31,12 +31,12 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• NeXT: fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); is_next() also matches the NeXT-Color core (Sep 29); and 2 more
 • NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue,  (Dec 10)
 • MSX: mount the battery-backed SRAM images the core asks for (Dec 6)
 • vhd: accept "name=value" lines in the geometry .cfg (Dec 1); terminate the .cfg file name and bound it to the buffer (Dec 1)
 • XL1200: Ethernet bridge (the 82586 in the FPGA, Main as the wire) and the cloc (Nov 27)
 • Firebeat: serve CD/DVD and hard disk CHDs (Nov 23)
-• DECAlphaStation200: support/decalpha, the DEC AlphaStation 200 core's Main side (Nov 14)
 • and 10 more systems (full report: update_flags/cm_report.md)
 MiSTer fixes it doesn't have yet (video, input, menu): 34.
 ```
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 34.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 316. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 115.
+Commits checked since 2025-10-01: 318. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 116.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -122,6 +122,7 @@ Commits checked since 2025-10-01: 316. Its base: about **2026-05-26**. Commits a
 - `df0538a` 2026-07-25 minimig: add A2065 Ethernet card support (#1247)
 
 ### NeXT
+- `54113f2` 2026-12-15 NeXT: fix fixed-VHD footer/geometry handling and add HDD formatting SCSI responses (#1461)
 - `5a3a086` 2026-09-29 NeXT: is_next() also matches the NeXT-Color core (#1329)
 - `7f34486` 2026-09-24 NeXT: serve the SCSI target responses, CD audio and the MO ECC from Main
 - `6cda9cc` 2026-09-10 Add support for NeXT - Ethernet and RTC
