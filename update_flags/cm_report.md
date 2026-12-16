@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-15 12:50 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `83da297`.
+Checked 2026-12-16 06:40 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `d15d1b6`.
 
 | | Verdict |
 |---|---|
@@ -38,7 +38,7 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • XL1200: Ethernet bridge (the 82586 in the FPGA, Main as the wire) and the cloc (Nov 27)
 • Firebeat: serve CD/DVD and hard disk CHDs (Nov 23)
 • and 10 more systems (full report: update_flags/cm_report.md)
-MiSTer fixes it doesn't have yet (video, input, menu): 34.
+MiSTer fixes it doesn't have yet (video, input, menu): 35.
 ```
 
 ## Linux details
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 34.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 318. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 116.
+Commits checked since 2025-10-01: 319. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 116.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -165,6 +165,7 @@ Commits checked since 2025-10-01: 318. Its base: about **2026-05-26**. Commits a
 - `50ebd7c` 2026-12-01 vhd: terminate the .cfg file name and bound it to the buffer
 
 ### MiSTer itself (video, input, menu, files)
+- `d15d1b6` 2026-12-15 video: set HDMI audio rate from EDID (#1459)
 - `3063d47` 2026-12-03 Add ini option to remember last used core.
 - `cdae0f9` 2026-12-02 mgl: start every item with submenu = -1 (#1443)
 - `d1d3857` 2026-11-30 menu: remember last loaded core.
