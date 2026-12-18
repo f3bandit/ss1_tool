@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-18 16:22 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `985a386`.
+Checked 2026-12-18 20:40 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `61378e4`.
 
 | | Verdict |
 |---|---|
@@ -31,13 +31,13 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
 • Apple-IIgs: support S5-S8 disk mounts, 2MG/DC42 protection, and seam-safe writebac (Dec 16)
 • NeXT: add 8x64KB run-coalescing disk write cache (Dec 16); fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); and 3 more
 • NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue,  (Dec 10)
 • MSX: mount the battery-backed SRAM images the core asks for (Dec 6)
 • vhd: accept "name=value" lines in the geometry .cfg (Dec 1); terminate the .cfg file name and bound it to the buffer (Dec 1)
-• XL1200: Ethernet bridge (the 82586 in the FPGA, Main as the wire) and the cloc (Nov 27)
-• and 11 more systems (full report: update_flags/cm_report.md)
+• and 12 more systems (full report: update_flags/cm_report.md)
 MiSTer fixes it doesn't have yet (video, input, menu): 35.
 ```
 
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 35.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 327. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 122.
+Commits checked since 2025-10-01: 329. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 123.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -75,6 +75,9 @@ Commits checked since 2025-10-01: 327. Its base: about **2026-05-26**. Commits a
 - `8482082` 2026-11-14 Atari ST: "Border" option in the system menu (#1421)
 - `04f91c6` 2026-11-11 Atari ST: STX, SCP and IPF floppy images (#1419)
 - `8bc47c0` 2026-10-19 Atari ST: apply MGL file items (floppy, ACSI, cartridge, TOS) (#1369)
+
+### BeBox
+- `3b7ae97` 2026-12-18 BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translation (#1474)
 
 ### DECAlphaStation200
 - `fed03e5` 2026-11-14 DECAlphaStation200: support/decalpha, the DEC AlphaStation 200 core's Main side (#1423)
