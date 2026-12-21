@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-18 20:40 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `61378e4`.
+Checked 2026-12-21 19:14 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `9c74457`.
 
 | | Verdict |
 |---|---|
@@ -31,14 +31,14 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• x86 share: requests for clients that can handle long names (Dec 21); show files and folders with long names to DOS (Dec 21)
 • BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
 • Apple-IIgs: support S5-S8 disk mounts, 2MG/DC42 protection, and seam-safe writebac (Dec 16)
 • NeXT: add 8x64KB run-coalescing disk write cache (Dec 16); fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); and 3 more
 • NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue,  (Dec 10)
 • MSX: mount the battery-backed SRAM images the core asks for (Dec 6)
-• vhd: accept "name=value" lines in the geometry .cfg (Dec 1); terminate the .cfg file name and bound it to the buffer (Dec 1)
-• and 12 more systems (full report: update_flags/cm_report.md)
-MiSTer fixes it doesn't have yet (video, input, menu): 35.
+• and 13 more systems (full report: update_flags/cm_report.md)
+MiSTer fixes it doesn't have yet (video, input, menu): 39.
 ```
 
 ## Linux details
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 35.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 329. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 123.
+Commits checked since 2025-10-01: 335. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 123.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -171,7 +171,15 @@ Commits checked since 2025-10-01: 329. Its base: about **2026-05-26**. Commits a
 - `ec4ae79` 2026-12-01 vhd: accept "name=value" lines in the geometry .cfg
 - `50ebd7c` 2026-12-01 vhd: terminate the .cfg file name and bound it to the buffer
 
+### x86 share
+- `9c74457` 2026-12-21 x86 share: requests for clients that can handle long names (#1479)
+- `d3e9265` 2026-12-21 x86 share: show files and folders with long names to DOS (#1478)
+
 ### MiSTer itself (video, input, menu, files)
+- `35fe09a` 2026-12-21 input: Improve Wiimote calculations (#1473)
+- `10705be` 2026-12-21 ide: gather the hard disk writes into runs of up to 64 KB (#1480)
+- `e8b8d05` 2026-12-21 Add a threaded worker for blocking input device scanning (#1477)
+- `2637c5a` 2026-12-21 Add bandai playdia CD support (#1476)
 - `d15d1b6` 2026-12-15 video: set HDMI audio rate from EDID (#1459)
 - `3063d47` 2026-12-03 Add ini option to remember last used core.
 - `cdae0f9` 2026-12-02 mgl: start every item with submenu = -1 (#1443)
