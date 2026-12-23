@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-22 09:12 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `161b4ef`.
+Checked 2026-12-23 17:58 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `8b6dfa4`.
 
 | | Verdict |
 |---|---|
@@ -26,18 +26,18 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Nintendo 64: Improved CIC detection (Sep 18); 64DD Support (Jul 25); and 1 more
 • Saturn: detect RAM cartridge via boot metadata (Oct 16)
 • PC-FX: Adds PCFX system support (Oct 17)
-• Minimig (Amiga): CD32 disc spin-up at Original speed (Oct 31); CD32 drive protocol of the real Chinon (Oct 30); and 23 more
+• Minimig (Amiga): fix the CD32 NVRAM load after "Start CD32 Game" and report save proble (Dec 23); CD32 disc spin-up at Original speed (Oct 31); and 24 more
 • Atari ST: "Border" option in the system menu (Nov 14); STX, SCP and IPF floppy images (Nov 11); and 1 more
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• SkinkMax: Adds Ethernet bridge and shared folder support (Dec 23)
 • x86 share: requests for clients that can handle long names (Dec 21); show files and folders with long names to DOS (Dec 21)
 • BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
 • Apple-IIgs: support S5-S8 disk mounts, 2MG/DC42 protection, and seam-safe writebac (Dec 16)
 • NeXT: add 8x64KB run-coalescing disk write cache (Dec 16); fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); and 3 more
 • NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue,  (Dec 10)
-• MSX: mount the battery-backed SRAM images the core asks for (Dec 6)
-• and 13 more systems (full report: update_flags/cm_report.md)
+• and 14 more systems (full report: update_flags/cm_report.md)
 MiSTer fixes it doesn't have yet (video, input, menu): 39.
 ```
 
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 39.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 337. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 125.
+Commits checked since 2025-10-01: 340. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 126.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -101,6 +101,7 @@ Commits checked since 2025-10-01: 337. Its base: about **2026-05-26**. Commits a
 - `035b86f` 2026-08-02 Mac: add BlueSCSI Toolbox, CD changer, and CD-ROM image support (#1255)
 
 ### Minimig (Amiga)
+- `8b6dfa4` 2026-12-23 akiko: fix the CD32 NVRAM load after "Start CD32 Game" and report save problems on screen (#1486)
 - `c7715f3` 2026-10-31 Minimig: CD32 disc spin-up at Original speed
 - `6b310ec` 2026-10-30 Minimig: CD32 drive protocol of the real Chinon
 - `ea69b48` 2026-10-22 Minimig: SNAC joystick on the user port
@@ -157,6 +158,9 @@ Commits checked since 2025-10-01: 337. Its base: about **2026-05-26**. Commits a
 
 ### Saturn
 - `146a6df` 2026-10-16 Saturn: detect RAM cartridge via boot metadata (#1355)
+
+### SkinkMax
+- `2ffb8e1` 2026-12-23 SkinkMax: Adds Ethernet bridge and shared folder support (#1483)
 
 ### Sun family
 - `ebcdb4e` 2026-10-06 Add Sun family support (Sun-2, Sun-3, SPARCstation) (#1344)
