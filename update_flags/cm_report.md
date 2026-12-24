@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-23 17:58 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `8b6dfa4`.
+Checked 2026-12-24 11:44 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `0d89452`.
 
 | | Verdict |
 |---|---|
@@ -30,7 +30,7 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Atari ST: "Border" option in the system menu (Nov 14); STX, SCP and IPF floppy images (Nov 11); and 1 more
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
-• Macintosh: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); fast scsi (Oct 5); and 2 more
+• Macintosh: mount a default PRAM image when the slot has nothing saved (Dec 24); add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); and 3 more
 • SkinkMax: Adds Ethernet bridge and shared folder support (Dec 23)
 • x86 share: requests for clients that can handle long names (Dec 21); show files and folders with long names to DOS (Dec 21)
 • BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 39.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 340. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 126.
+Commits checked since 2025-10-01: 341. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 126.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -95,6 +95,7 @@ Commits checked since 2025-10-01: 340. Its base: about **2026-05-26**. Commits a
 - `5771e3e` 2026-12-06 MSX: mount the battery-backed SRAM images the core asks for (#1453)
 
 ### Macintosh
+- `0d89452` 2026-12-24 mac: mount a default PRAM image when the slot has nothing saved (#1488)
 - `79787d3` 2026-10-10 mac: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (#1350)
 - `6ddadac` 2026-10-05 mac: fast scsi (#1336)
 - `f6a3caa` 2026-09-21 Mac: ethernet pr with scsi optimizations with q800 eth (#1321)
