@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-24 11:44 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `0d89452`.
+Checked 2026-12-27 22:58 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `5b573d3`.
 
 | | Verdict |
 |---|---|
