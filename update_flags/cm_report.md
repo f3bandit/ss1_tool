@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-27 22:58 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `5b573d3`.
+Checked 2026-12-28 11:55 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `e20e32f`.
 
 | | Verdict |
 |---|---|
@@ -30,14 +30,14 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Atari ST: "Border" option in the system menu (Nov 14); STX, SCP and IPF floppy images (Nov 11); and 1 more
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
-• Macintosh: mount a default PRAM image when the slot has nothing saved (Dec 24); add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (Oct 10); and 3 more
+• Macintosh: Support the Macintosh II and LC 475 (Dec 28); mount a default PRAM image when the slot has nothing saved (Dec 24); and 4 more
+• Pentium-PC: add core support, DDR3 Ethernet bridge, and CD-ROM translation (Dec 28)
 • SkinkMax: Adds Ethernet bridge and shared folder support (Dec 23)
 • x86 share: requests for clients that can handle long names (Dec 21); show files and folders with long names to DOS (Dec 21)
 • BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
 • Apple-IIgs: support S5-S8 disk mounts, 2MG/DC42 protection, and seam-safe writebac (Dec 16)
 • NeXT: add 8x64KB run-coalescing disk write cache (Dec 16); fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); and 3 more
-• NeXT-Color: the network mode from the core's mailbox (NXTETH02), a receive queue,  (Dec 10)
-• and 14 more systems (full report: update_flags/cm_report.md)
+• and 15 more systems (full report: update_flags/cm_report.md)
 MiSTer fixes it doesn't have yet (video, input, menu): 39.
 ```
 
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 39.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 341. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 126.
+Commits checked since 2025-10-01: 348. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 131.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -95,6 +95,7 @@ Commits checked since 2025-10-01: 341. Its base: about **2026-05-26**. Commits a
 - `5771e3e` 2026-12-06 MSX: mount the battery-backed SRAM images the core asks for (#1453)
 
 ### Macintosh
+- `e40d734` 2026-12-28 Mac: Support the Macintosh II and LC 475 (#1491)
 - `0d89452` 2026-12-24 mac: mount a default PRAM image when the slot has nothing saved (#1488)
 - `79787d3` 2026-10-10 mac: add MacPPC7300 support (SCSI/CD, DDR3 ring Ethernet) (#1350)
 - `6ddadac` 2026-10-05 mac: fast scsi (#1336)
@@ -153,6 +154,9 @@ Commits checked since 2025-10-01: 341. Its base: about **2026-05-26**. Commits a
 
 ### PCAT-286
 - `bb73090` 2026-10-19 Add PCAT-286 core support (#1367)
+
+### Pentium-PC
+- `e20e32f` 2026-12-28 Pentium-PC: add core support, DDR3 Ethernet bridge, and CD-ROM translation (#1490)
 
 ### SGI Indy
 - `eddc655` 2026-10-24 SGI Indy: Ethernet and SCSI write buffer (#1385)
