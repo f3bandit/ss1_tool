@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-30 17:48 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `db3cdf2`.
+Checked 2026-12-30 23:48 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `fc16ab8`.
 
 | | Verdict |
 |---|---|
@@ -38,7 +38,7 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple-IIgs: support S5-S8 disk mounts, 2MG/DC42 protection, and seam-safe writebac (Dec 16)
 • NeXT: add 8x64KB run-coalescing disk write cache (Dec 16); fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); and 3 more
 • and 15 more systems (full report: update_flags/cm_report.md)
-MiSTer fixes it doesn't have yet (video, input, menu): 39.
+MiSTer fixes it doesn't have yet (video, input, menu): 40.
 ```
 
 ## Linux details
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 39.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 351. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 132.
+Commits checked since 2025-10-01: 352. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 132.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -187,6 +187,7 @@ Commits checked since 2025-10-01: 351. Its base: about **2026-05-26**. Commits a
 - `d3e9265` 2026-12-21 x86 share: show files and folders with long names to DOS (#1478)
 
 ### MiSTer itself (video, input, menu, files)
+- `fc16ab8` 2026-12-31 Increase Main process priority.
 - `35fe09a` 2026-12-21 input: Improve Wiimote calculations (#1473)
 - `10705be` 2026-12-21 ide: gather the hard disk writes into runs of up to 64 KB (#1480)
 - `e8b8d05` 2026-12-21 Add a threaded worker for blocking input device scanning (#1477)
