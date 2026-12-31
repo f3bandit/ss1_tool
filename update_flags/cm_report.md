@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-30 23:48 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `fc16ab8`.
+Checked 2026-12-31 06:54 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `6d95c53`.
 
 | | Verdict |
 |---|---|
@@ -31,7 +31,7 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: Support the Macintosh II and LC 475 (Dec 28); mount a default PRAM image when the slot has nothing saved (Dec 24); and 4 more
-• Pentium-PC: hash host MAC and microSD CID for per-device NIC MAC (Dec 30); wire x86 shared folder polling and reset (Dec 28); and 1 more
+• Pentium-PC: OSD slot labels, MGL isolation, Reset settings unmount, and VHD footer (Dec 30); hash host MAC and microSD CID for per-device NIC MAC (Dec 30); and 2 more
 • SkinkMax: Adds Ethernet bridge and shared folder support (Dec 23)
 • x86 share: requests for clients that can handle long names (Dec 21); show files and folders with long names to DOS (Dec 21)
 • BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 40.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 352. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 132.
+Commits checked since 2025-10-01: 353. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 132.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -156,6 +156,7 @@ Commits checked since 2025-10-01: 352. Its base: about **2026-05-26**. Commits a
 - `bb73090` 2026-10-19 Add PCAT-286 core support (#1367)
 
 ### Pentium-PC
+- `6d95c53` 2026-12-30 Pentium-PC: OSD slot labels, MGL isolation, Reset settings unmount, and VHD footer handling (#1502)
 - `f5f6832` 2026-12-30 Pentium-PC: hash host MAC and microSD CID for per-device NIC MAC (#1500)
 - `089b77f` 2026-12-28 Pentium-PC: wire x86 shared folder polling and reset (#1499)
 - `e20e32f` 2026-12-28 Pentium-PC: add core support, DDR3 Ethernet bridge, and CD-ROM translation (#1490)
