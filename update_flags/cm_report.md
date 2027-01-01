@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2027-01-01 11:29 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `5e307ed`.
+Checked 2027-01-01 20:07 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `0318591`.
 
 | | Verdict |
 |---|---|
@@ -26,7 +26,7 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Nintendo 64: Improved CIC detection (Sep 18); 64DD Support (Jul 25); and 1 more
 • Saturn: detect RAM cartridge via boot metadata (Oct 16)
 • PC-FX: Adds PCFX system support (Oct 17)
-• Minimig (Amiga): fix the CD32 NVRAM load after "Start CD32 Game" and report save proble (Dec 23); CD32 disc spin-up at Original speed (Oct 31); and 24 more
+• Minimig (Amiga): Ethernet Off removes the A2065, Toccata option (Jan 1); fix the CD32 NVRAM load after "Start CD32 Game" and report save proble (Dec 23); and 25 more
 • Atari ST: "Border" option in the system menu (Nov 14); STX, SCP and IPF floppy images (Nov 11); and 1 more
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 40.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 356. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 134.
+Commits checked since 2025-10-01: 360. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 137.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -103,6 +103,7 @@ Commits checked since 2025-10-01: 356. Its base: about **2026-05-26**. Commits a
 - `035b86f` 2026-08-02 Mac: add BlueSCSI Toolbox, CD changer, and CD-ROM image support (#1255)
 
 ### Minimig (Amiga)
+- `0318591` 2027-01-01 Minimig: Ethernet Off removes the A2065, Toccata option (#1511)
 - `8b6dfa4` 2026-12-23 akiko: fix the CD32 NVRAM load after "Start CD32 Game" and report save problems on screen (#1486)
 - `c7715f3` 2026-10-31 Minimig: CD32 disc spin-up at Original speed
 - `6b310ec` 2026-10-30 Minimig: CD32 drive protocol of the real Chinon
