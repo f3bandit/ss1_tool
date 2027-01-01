@@ -1,6 +1,6 @@
 # Console Mode safety report
 
-Checked 2026-12-31 06:54 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `6d95c53`.
+Checked 2027-01-01 11:29 UTC: Console Mode **2.0-RC-1**, MiSTer Linux **261203**, MiSTer Main `5e307ed`.
 
 | | Verdict |
 |---|---|
@@ -31,13 +31,13 @@ Cores that need newer MiSTer support than Console Mode has, so they may not work
 • Apple II: floppy disk fixes (Sep 18); WOZ support, save states, screenshots (Sep 13)
 • Apple IIgs: Uthernet II (W5100) Ethernet card support (Nov 10); disk-format codec + MiSTer integration (Jun 15)
 • Macintosh: Support the Macintosh II and LC 475 (Dec 28); mount a default PRAM image when the slot has nothing saved (Dec 24); and 4 more
+• NUON system: Add support for NUON system (Dec 31)
 • Pentium-PC: OSD slot labels, MGL isolation, Reset settings unmount, and VHD footer (Dec 30); hash host MAC and microSD CID for per-device NIC MAC (Dec 30); and 2 more
 • SkinkMax: Adds Ethernet bridge and shared folder support (Dec 23)
 • x86 share: requests for clients that can handle long names (Dec 21); show files and folders with long names to DOS (Dec 21)
 • BeBox: add core support, DEC 21040 Ethernet bridge, and SCSI CD-ROM translati (Dec 18)
 • Apple-IIgs: support S5-S8 disk mounts, 2MG/DC42 protection, and seam-safe writebac (Dec 16)
-• NeXT: add 8x64KB run-coalescing disk write cache (Dec 16); fix fixed-VHD footer/geometry handling and add HDD formatting SCSI res (Dec 15); and 3 more
-• and 15 more systems (full report: update_flags/cm_report.md)
+• and 16 more systems (full report: update_flags/cm_report.md)
 MiSTer fixes it doesn't have yet (video, input, menu): 40.
 ```
 
@@ -52,7 +52,7 @@ MiSTer fixes it doesn't have yet (video, input, menu): 40.
 
 ## Upstream MiSTer Main changes Console Mode's MiSTer doesn't have
 
-Commits checked since 2025-10-01: 353. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 132.
+Commits checked since 2025-10-01: 356. Its base: about **2026-05-26**. Commits after that whose changes can't be told from strings: 134.
 
 ### Apple II
 - `75b96ac` 2026-09-18 Apple-II:  floppy disk fixes (#1317)
@@ -129,6 +129,9 @@ Commits checked since 2025-10-01: 353. Its base: about **2026-05-26**. Commits a
 - `ac8f375` 2026-08-05 minimig: dedicated CD32/CDTV drive slots, with back-compat for existing configs (#1264)
 - `7d88019` 2026-08-03 minimig: native CD32 (Akiko) and CDTV CD-ROM host support (#1258)
 - `df0538a` 2026-07-25 minimig: add A2065 Ethernet card support (#1247)
+
+### NUON system
+- `5e307ed` 2026-12-31 Add support for NUON system (#1507)
 
 ### NeXT
 - `4e03abc` 2026-12-16 NeXT: add 8x64KB run-coalescing disk write cache (#1462)
